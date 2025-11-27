@@ -1,0 +1,12 @@
+{
+    "name": "examen/proyecto",
+    "description": "Proyecto para examen de despliegue con nginx y PHP",
+    "autoload": {
+        "psr-4": {
+            "Proyecto\\": "src/"
+        }
+    },
+    "require": {
+        "nesbot/carbon": "^3.0"
+    }
+}
